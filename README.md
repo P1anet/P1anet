@@ -34,8 +34,8 @@
 
 #### ⭐ Check out my recent stars
 
-- [OwlHowlinMornSky/AssetStudio-Arknights](https://github.com/OwlHowlinMornSky/AssetStudio-Arknights) - AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles. (4 weeks ago)
-- [Perfare/AssetStudio](https://github.com/Perfare/AssetStudio) - AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles. (4 weeks ago)
+- [OwlHowlinMornSky/AssetStudio-Arknights](https://github.com/OwlHowlinMornSky/AssetStudio-Arknights) - AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles. (1 month ago)
+- [Perfare/AssetStudio](https://github.com/Perfare/AssetStudio) - AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles. (1 month ago)
 - [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) - A free, open-source Windows desktop organizer with native-feeling WinUI 3 widgets. (2 months ago)
 - [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) - ehviewer，用爱发电，快乐前行 (3 months ago)
 - [Hollow-YK/Miao3trike_Flutter](https://github.com/Hollow-YK/Miao3trike_Flutter) - 一个明日方舟划火柴小工具的魔改版再把UI改成Flutter (4 months ago)
@@ -51,7 +51,7 @@
 - [杭州骑行路线分享](https://p1anet.github.io/2024/01/31/bikeroutes/) (2 years ago)
 - [个人使用软件列表](https://p1anet.github.io/2023/12/24/apps/) (2 years ago)
 - [318川藏南线骑行计划](https://p1anet.github.io/2023/12/22/318-plan/) (2 years ago)
-- [摄影笔记](https://p1anet.github.io/2023/12/18/photography/) (2 years ago)
+- [摄影笔记](https://p1anet.github.io/2023/12/18/photography/) (3 years ago)
 - [Git - 分布式版本控制工具](https://p1anet.github.io/2023/12/15/git/) (3 years ago)
 
 #### 👯‍♂️ How to reach me
